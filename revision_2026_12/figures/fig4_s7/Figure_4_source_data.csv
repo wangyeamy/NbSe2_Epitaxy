@@ -1,0 +1,14 @@
+panel,observable,functional,electronic_solution,k_mesh,q_A,value,unit,C_reference_job,U_reference_job,C_displaced_job,U_displaced_job,isolated_hBN_job
+a,direct_delta_I,PBE-D3(BJ),high,3x3x1,0,0,meV/supercell,26904506,26946619,,,
+a,direct_delta_I,PBE-D3(BJ),high,3x3x1,-.010,3.38319165196368804,meV/supercell,26904506,26946619,28938656,28951169,
+a,direct_delta_I,PBE-D3(BJ),high,3x3x1,-0.02,6.71250475916031984000,meV/supercell,26904506,26946619,26949991,27033088,
+a,direct_delta_I,PBE-D3(BJ),low (SCF threshold 1e-9 Ry),3x3x1,0.0,0.0,meV/supercell,29505380_0,29505380_1,29505380_0,29505380_1,
+a,direct_delta_I,PBE-D3(BJ),low (SCF threshold 1e-9 Ry),3x3x1,-0.01,3.7046463156316296,meV/supercell,29505380_0,29505380_1,29494656_0,29494656_1,
+a,direct_delta_I,PBE-D3(BJ),low (SCF threshold 1e-9 Ry),3x3x1,-0.02,7.350478104299498,meV/supercell,29505380_0,29505380_1,29505380_2,29505380_3,
+a,direct_delta_I,PBE-D3(BJ),spin-unpolarized,3x3x1,0.0,0.0,meV/supercell,29511640_0,29511640_1,29511640_0,29511640_1,
+a,direct_delta_I,PBE-D3(BJ),spin-unpolarized,3x3x1,-0.01,3.704428325216413,meV/supercell,29511640_0,29511640_1,29511640_2,29511640_3,
+a,direct_delta_I,PBE-D3(BJ),spin-unpolarized,3x3x1,-0.02,7.350151812567023,meV/supercell,29511640_0,29511640_1,29511640_4,29511640_5,
+b,reference_binding_per_area,PBE-D3(BJ),high,4x4x1,0,-13.576022969409,meV/Angstrom^2,28974807,28978111,,,29325283
+c,direct_delta_I,PBE-D3(BJ),high,4x4x1,-0.02,6.70107597693700488,meV/supercell,28974807,28978111,28979122,28980693,
+b,reference_binding_per_area,vdW-DF-cx,vdW-DF-cx self-consistent,4x4x1,0,-17.625927251784,meV/Angstrom^2,29233927,29247869,,,29325283
+c,direct_delta_I,vdW-DF-cx,vdW-DF-cx self-consistent,4x4x1,-0.02,4.22932970728268490000,meV/supercell,29233927,29247869,29248427,29270249,

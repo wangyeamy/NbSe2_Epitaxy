@@ -1,0 +1,9 @@
+q_A,encapsulated_Slurm_job,unencapsulated_Slurm_job,encapsulated_QE_total_energy_Ry,unencapsulated_QE_total_energy_Ry,encapsulated_deformation_meV_per_supercell,unencapsulated_deformation_meV_per_supercell,interaction_change_meV_per_supercell,energy_provenance
+-0.10,29556139_4,29556139_5,-13507.564921722356,-12271.350429371854,113.5828,79.3978,34.18495,Both totals from final QE XML (Hartree converted to Ry).
+-0.05,29556139_0,29556139_1,-13507.571127313312,-12271.355438849994,29.1514,11.2404,17.91100,Both totals from final QE XML (Hartree converted to Ry).
+-0.02,29511640_4,29511640_5,-13507.572898222840,-12271.356433551250,5.0570,-2.2932,7.35015,Both totals from final QE XML (Hartree converted to Ry).
+-0.01,29511640_2,29511640_3,-13507.573164797528,-12271.356432170204,1.4300,-2.2744,3.70443,Both totals from final QE XML (Hartree converted to Ry).
+0.00,29511640_0,29511640_1,-13507.573269903364,-12271.356265005580,0.0000,0.0000,0.00000,Both totals from final QE XML (Hartree converted to Ry).
+0.01,29530993_0,29545161_1,-13507.573213546038,-12271.355932086142,0.7668,4.5296,-3.76282,Both totals from final QE XML (Hartree converted to Ry).
+0.02,29530993_2,29530993_3,-13507.572995914344,-12271.355433912802,3.7278,11.3076,-7.57978,Both totals from final QE XML (Hartree converted to Ry).
+0.05,29556139_2,29556139_3,-13507.571374987362,-12271.352949753736,25.7816,45.1063,-19.32465,Both totals from final QE XML (Hartree converted to Ry).

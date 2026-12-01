@@ -2,7 +2,11 @@
 
 Analysis and figure-reproduction code accompanying **Resolving interfacial mechanics of monolayer NbSe2 grown by confined epitaxy** (Ye Wang).
 
-Version: 1.0.0-review, 30 September 2026. This is a local review package; no repository URL or DOI has yet been assigned.
+**Revised manuscript (V3).** [Supplementary code, figure source data and original Quantum ESPRESSO records](revision_2026_12/README.md).
+
+## September 2026 review package
+
+Version 1.0.0-review, 30 September 2026. The instructions and figure numbers below apply to this earlier version.
 
 ## Run
 

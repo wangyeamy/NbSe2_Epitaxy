@@ -1,0 +1,2 @@
+# Keep the distributed bytes stable so that input and archive hashes can be verified.
+* -text
